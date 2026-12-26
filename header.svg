@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="184" viewBox="0 0 1000 184" role="img" aria-label="Liah1m · Fullstack development and systems analysis">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.25" fill="#35516a"/></pattern></defs>
+<rect width="1000" height="184" rx="18" fill="#0c1b2b"/>
+<rect x="580" width="410" height="180" fill="url(#grid)"/>
+<text x="42" y="88" font-family="Consolas,monospace" font-size="57" font-weight="bold" fill="#f3f8ff">Liah1m<tspan fill="#52e4bc">_</tspan></text>
+<text x="44" y="138" font-family="Arial,sans-serif" font-size="27" fill="#c1d9ee">Fullstack development &amp; systems analysis</text>
+<g fill="#10293c" stroke="#52e4bc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M701 92H904" stroke="#7899b8"/>
+<rect x="624" y="60" width="85" height="64" rx="8"/><path d="M624 78H709M638 69H641M650 69H653M640 91H690M640 105H670"/>
+<rect x="765" y="58" width="68" height="68" rx="15"/><path d="M786 83L777 92L786 101M812 83L821 92L812 101M804 76L794 108"/>
+<path d="M888 68V116A32 11 0 0 0 952 116V68Z"/><ellipse cx="920" cy="68" rx="32" ry="11"/><path d="M888 92A32 11 0 0 0 952 92"/>
+</g></svg>
